@@ -10,6 +10,8 @@ from openai import OpenAI
 
 # 1. API SETUP
 # Get your key from: https://platform.openai.com/api-keys
+# WARNING: Do not hardcode your API key here - it will be exposed in git!
+# See API_KEY_SECURITY.md for secure methods (use .env file or key.txt)
 API_KEY = "sk-proj-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" 
 
 # 2. FOLDER SETUP

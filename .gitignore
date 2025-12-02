@@ -1,0 +1,33 @@
+# Environment variables and credentials
+.env
+key.txt
+key1.txt
+*.key
+
+# Test outputs
+Test_Export.xlsx
+Sales_Viability_Report.xlsx
+test_output.xlsx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
