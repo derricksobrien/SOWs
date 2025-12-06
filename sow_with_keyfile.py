@@ -8,7 +8,7 @@ import pandas as pd
 from docx import Document
 from pypdf import PdfReader
 
-def load_api_key(filename="key.txt"):
+def load_api_key(filename="C:\\keys\\key.txt"):
     """Load API key from a text file."""
     if not os.path.exists(filename):
         raise FileNotFoundError(

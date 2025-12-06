@@ -10,7 +10,12 @@ from openai import OpenAI
 
 # 1. API SETUP
 # Get your key from: https://platform.openai.com/api-keys
-# WARNING: Do not hardcode your API key here - it will be exposed in git!
+# Set your OpenAI API key as an environment variable before running:
+#   Windows: set OPENAI_API_KEY=sk-proj-xxxx...
+#   Mac/Linux: export OPENAI_API_KEY=sk-proj-xxxx...
+API_KEY = os.environ.get("OPENAI_API_KEY")
+if not API_KEY:
+    raise ValueError("OpenAI API key not found. Please set the OPENAI_API_KEY environment variable.")
 # See API_KEY_SECURITY.md for secure methods (use .env file or key.txt)
 API_KEY = "sk-proj-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" 
 

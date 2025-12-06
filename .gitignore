@@ -31,3 +31,9 @@ build/
 # OS
 .DS_Store
 Thumbs.db
+
+# Data directories
+data/
+SOW's_1/
+To share/
+
